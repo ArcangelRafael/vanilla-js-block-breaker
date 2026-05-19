@@ -1,0 +1,24 @@
+
+	body
+	{
+	background: url(7.jpg), #000;
+	background-size: cover; /* Encajamos la imagen al 100% del ancho */
+	background-repeat: no-repeat; /* Indicamos que no se repetira */
+	background-position: 0px 0px; /* El background-position trabaja con el primer valor de izquierda a derecha y el segundo valor de arriba hacia abajo*/
+	background-attachment: fixed; /* Establecemos una posicion fija para la imagen */
+		
+	}
+
+
+
+canvas {
+	background:rgba(24,8,33,.2);
+	padding:20px;
+	margin:120px 400px;
+	color:#fff;
+	box-shadow:0 5px 5px 3px rgba(0, 0, 0, 0.25);
+
+
+
+
+}
